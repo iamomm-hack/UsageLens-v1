@@ -1,0 +1,74 @@
+#usageLensBar {
+  margin-top: 10px;
+  padding: 12px;
+  border-radius: 14px;
+  background-color: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+
+  color: #ffffff;
+  font-family: Inter, Arial, sans-serif;
+
+  transition: transform 0.35s ease, opacity 0.35s ease, margin 0.35s ease;
+  transform: translateY(0);
+  opacity: 1;
+}
+
+/* typing start -> bars niche shift */
+#usageLensBar.typing {
+  transform: translateY(22px);
+  opacity: 0.96;
+}
+
+/* user typing more -> aur niche */
+#usageLensBar.typing-active {
+  transform: translateY(34px);
+}
+
+.ul-row {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.ul-label {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  font-size: 12px;
+  font-weight: 600;
+  opacity: 0.95;
+}
+
+.ul-track {
+  width: 100%;
+  height: 8px;
+
+  border-radius: 999px;
+  background-color: rgba(255, 255, 255, 0.08);
+  overflow: hidden;
+}
+
+.ul-fill {
+  height: 100%;
+  width: 0%;
+  border-radius: 999px;
+  transition: width 0.45s ease;
+}
+
+.ul-fill.daily {
+  background: linear-gradient(90deg, #22c55e, #16a34a);
+  box-shadow: 0 0 10px rgba(34, 197, 94, 0.35);
+}
+
+.ul-fill.monthly {
+  background: linear-gradient(90deg, #8b5cf6, #7c3aed);
+  box-shadow: 0 0 10px rgba(139, 92, 246, 0.35);
+}
